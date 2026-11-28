@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechNova - 探索人工智能未来</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Segoe UI",Arial,sans-serif}
+:root{--primary:#4527a0;--secondary:#7e57c2;--accent:#00bcd4;--light:#f5f3ff;--dark:#24124d;--text:#333;--white:#fff}
+html{scroll-behavior:smooth}
+body{background:var(--light);color:var(--text);line-height:1.6}
+.container{width:90%;max-width:1200px;margin:auto}
+header{position:sticky;top:0;z-index:100;background:linear-gradient(90deg,var(--primary),var(--secondary));color:#fff;padding:1rem 0;box-shadow:0 2px 12px #0002}
+.nav{display:flex;justify-content:space-between;align-items:center}
+.logo{display:flex;align-items:center;gap:10px;font-size:1.7rem;font-weight:700}
+.logo i{color:var(--accent)}
+nav ul{display:flex;list-style:none;gap:2rem}
+nav a{color:#fff;text-decoration:none;font-weight:600;transition:.3s}
+nav a:hover{color:var(--accent)}
+.menu{display:none;font-size:1.5rem;cursor:pointer}
+.hero{min-height:80vh;display:flex;align-items:center;text-align:center;color:#fff;background:linear-gradient(135deg,#24124ddd,#4527a0cc),url("https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2070&q=80") center/cover}
+.hero-content{max-width:850px;margin:auto}
+.hero h1{font-size:3.6rem;margin-bottom:1rem;text-shadow:2px 3px 8px #0006}
+.hero p{font-size:1.25rem;margin-bottom:2rem}
+.btn{display:inline-block;padding:.85rem 2rem;border-radius:50px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;border:0;cursor:pointer;transition:.3s}
+.btn:hover{transform:translateY(-3px);background:#0097a7}
+section{padding:5rem 0}
+.title{text-align:center;margin-bottom:3rem}
+.title h2{font-size:2.5rem;color:var(--primary);margin-bottom:1rem}
+.title p{max-width:700px;margin:auto}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.about-img{border-radius:15px;overflow:hidden;box-shadow:0 10px 25px #0002}
+.about-img img{width:100%;display:block;transition:.5s}
+.about-img:hover img{transform:scale(1.05)}
+.about h3{font-size:1.8rem;color:var(--dark);margin-bottom:1rem}
+.about p{margin-bottom:1rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:3rem}
+.stat{background:#fff;text-align:center;padding:2rem 1rem;border-radius:14px;box-shadow:0 5px 18px #0000000d;transition:.3s}
+.stat:hover{transform:translateY(-8px)}
+.stat i{font-size:2.3rem;color:var(--secondary);margin-bottom:1rem}
+.stat h3{font-size:2.3rem;color:var(--dark)}
+.features{background:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.card{background:var(--light);border-radius:15px;overflow:hidden;box-shadow:0 5px 18px #0001;transition:.3s}
+.card:hover{transform:translateY(-10px)}
+.card img{width:100%;height:210px;object-fit:cover}
+.card-content{padding:1.5rem}
+.card h3{color:var(--dark);font-size:1.45rem;margin-bottom:.8rem}
+.card p{margin-bottom:1.2rem}
+.cta{background:linear-gradient(90deg,var(--primary),var(--secondary));color:#fff;text-align:center}
+.cta h2{font-size:2.5rem;margin-bottom:1rem}
+.cta p{max-width:700px;margin:0 auto 2rem;font-size:1.15rem}
+.cta .btn{background:#fff;color:var(--primary)}
+footer{background:var(--dark);color:#fff;padding:3rem 0 1rem}
+.footer{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
+footer h3{margin-bottom:1rem;color:var(--accent)}
+footer ul{list-style:none}
+footer li{margin:.6rem 0}
+footer a{color:#ddd;text-decoration:none}
+.social{display:flex;gap:1rem;margin-top:1rem}
+.social a{width:38px;height:38px;border-radius:50%;background:#ffffff18;display:flex;align-items:center;justify-content:center}
+.copy{text-align:center;border-top:1px solid #ffffff20;margin-top:2rem;padding-top:1.5rem}
+@media(max-width:900px){
+.about{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.footer{grid-template-columns:1fr 1fr}
+}
+@media(max-width:700px){
+.hero h1{font-size:2.5rem}nav ul{display:none;position:absolute;left:0;top:100%;width:100%;background:var(--primary);flex-direction:column;text-align:center;padding:1rem;gap:0}nav ul.active{display:flex}nav li{padding:.7rem}.menu{display:block}.grid,.stats,.footer{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<div class="logo"><i class="fas fa-microchip"></i><span>TechNova</span></div>
+<nav>
+<div class="menu"><i class="fas fa-bars"></i></div>
+<ul>
+<li><a href="#home">首页</a></li><li><a href="#about">关于我们</a></li><li><a href="#solutions">解决方案</a></li><li><a href="#join">加入我们</a></li><li><a href="#contact">联系我们</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<section class="hero" id="home">
+<div class="container hero-content">
+<h1>探索人工智能的无限可能</h1>
+<p>用智能技术连接现在与未来，让 AI 帮助个人、企业和社会创造更高效、更美好的明天。</p>
+<a class="btn" href="#solutions">探索我们的方案</a>
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+<div class="title"><h2>关于 TechNova</h2><p>我们专注于人工智能、自动化和数字创新，为不同领域提供简单而强大的智能解决方案。</p></div>
+<div class="about">
+<div class="about-img"><img src="https://images.unsplash.com/photo-1555255707-c07966088b7b?auto=format&fit=crop&w=1200&q=80" alt="AI technology"></div>
+<div>
+<h3>让科技真正服务于人</h3>
+<p>TechNova 致力于把复杂的人工智能技术转化为易于使用的产品，让更多人能够享受科技带来的便利。</p>
+<p>从智能助手到企业自动化，我们通过数据、算法和创新设计，帮助用户提高效率并发现新的机会。</p>
+<a class="btn" href="#solutions">了解更多</a>
+</div>
+</div>
+<div class="stats">
+<div class="stat"><i class="fas fa-robot"></i><h3 class="counter" data-target="120">0</h3><p>智能项目</p></div>
+<div class="stat"><i class="fas fa-users"></i><h3 class="counter" data-target="85000">0</h3><p>服务用户</p></div>
+<div class="stat"><i class="fas fa-globe"></i><h3 class="counter" data-target="32">0</h3><p>覆盖地区</p></div>
+<div class="stat"><i class="fas fa-bolt"></i><h3 class="counter" data-target="240">0</h3><p>自动化方案</p></div>
+</div>
+</div>
+</section>
+
+<section class="features" id="solutions">
+<div class="container">
+<div class="title"><h2>我们的解决方案</h2><p>从内容创作到企业运营，用智能技术解决真实世界的问题。</p></div>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1676299081847-824916de030a?auto=format&fit=crop&w=1000&q=80" alt="AI assistant"><div class="card-content"><h3>AI 智能助手</h3><p>帮助团队整理信息、生成内容、分析资料，让日常工作更加高效。</p><a class="btn" href="#">查看方案</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80" alt="Data analytics"><div class="card-content"><h3>数据智能分析</h3><p>将复杂的数据转化为清晰的洞察，帮助企业更快做出决策。</p><a class="btn" href="#">查看方案</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80" alt="Automation"><div class="card-content"><h3>智能自动化</h3><p>减少重复操作，让工作流程自动运行，把时间留给更重要的事情。</p><a class="btn" href="#">查看方案</a></div></div>
+</div>
+</div>
+</section>
+
+<section class="cta" id="join">
+<div class="container">
+<h2>一起创造智能未来</h2>
+<p>无论你是开发者、创业者还是普通用户，都可以加入这场技术创新。</p>
+<a class="btn" href="#contact">立即加入</a>
+</div>
+</section>
+
+<footer id="contact">
+<div class="container">
+<div class="footer">
+<div><h3>TechNova</h3><p>用人工智能推动创新，让科技变得更加简单、开放和有价值。</p><div class="social"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-github"></i></a><a href="#"><i class="fab fa-linkedin"></i></a></div></div>
+<div><h3>快速链接</h3><ul><li><a href="#home">首页</a></li><li><a href="#about">关于我们</a></li><li><a href="#solutions">解决方案</a></li><li><a href="#join">加入我们</a></li></ul></div>
+<div><h3>服务领域</h3><ul><li><a href="#">AI 助手</a></li><li><a href="#">数据分析</a></li><li><a href="#">自动化</a></li><li><a href="#">数字创新</a></li></ul></div>
+<div><h3>联系我们</h3><p><i class="fas fa-envelope"></i> hello@technova.example</p><p><i class="fas fa-phone"></i> +1 (555) 123-4567</p><p><i class="fas fa-map-marker-alt"></i> Innovation Center</p></div>
+</div>
+<div class="copy"><p>&copy; 2026 TechNova. All rights reserved.</p></div>
+</div>
+</footer>
+
+<script>
+document.querySelector(".menu").addEventListener("click",()=>document.querySelector("nav ul").classList.toggle("active"));
+const counters=document.querySelectorAll(".counter");
+function animate(){
+counters.forEach(c=>{
+const target=+c.dataset.target;
+let value=+c.innerText;
+const step=Math.max(1,Math.ceil(target/100));
+if(value<target){c.innerText=Math.min(target,value+step);requestAnimationFrame(animate)}
+});
+}
+window.addEventListener("load",animate);
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener("click",e=>{
+const id=a.getAttribute("href"); if(id!=="#"){e.preventDefault();document.querySelector(id)?.scrollIntoView({behavior:"smooth"});document.querySelector("nav ul").classList.remove("active")}
+}));
+</script>
+</body>
+</html>

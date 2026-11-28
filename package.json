@@ -1,8 +1,0 @@
-{
-  "name": "hao-node",
-  "version": "1.0.0",
-  "private": true,
-  "description": "single-file node service",
-  "main": "index.js",
-  "scripts": { "start": "node index.js" }
-}
